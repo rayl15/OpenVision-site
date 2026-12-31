@@ -11,17 +11,28 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="in"><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 40 40" fill="none" stroke="#45d99a" stroke-width="2" aria-hidden="true"><ellipse cx="20" cy="20" rx="17" ry="14"/><ellipse cx="20" cy="20" rx="17" ry="14" transform="rotate(60 20 20)"/><ellipse cx="20" cy="20" rx="17" ry="14" transform="rotate(120 20 20)"/></svg>OpenVision</a><nav aria-label="Main"><a href="get.html">Get the app</a><a href="sponsors.html">Sponsors</a><a href="https://github.com/rayl15/OpenVision">GitHub</a></nav></div></header>
 <main id="main">
-<section class="band hero"><div class="in">
-<div class="copy">
+<section class="show" aria-label="How OpenVision answers a question">
+<div class="view"><canvas aria-hidden="true"></canvas></div>
+<div class="story">
+<div class="beat first"><div class="copy">
 <h1>Ask your glasses what you’re looking at</h1>
-<p>OpenVision is a free, open-source iPhone app that connects Ray-Ban Meta glasses to the AI you choose, including models that run on your phone.</p>
+<p>A free, open-source iPhone app that connects Ray-Ban Meta glasses to the AI you choose. It can even run on your phone.</p>
 <div class="btns"><a class="btn main" href="get.html">Get the app</a><a class="btn" href="https://github.com/rayl15/OpenVision">See the code</a></div>
 <p class="note">For now you build it yourself on a Mac. TestFlight isn’t available yet.</p>
+</div></div>
+<div class="beat"><div class="copy"><h2>You ask out loud</h2><p>Say “Ok Vision, take a photo. What does this menu say?” Your hands stay free, and your phone stays in your pocket.</p></div></div>
+<div class="beat"><div class="copy"><h2>The photo goes to your iPhone</h2><p>The glasses take the picture and send it straight to the app.</p></div></div>
+<div class="beat"><div class="copy"><h2>A model inside your phone reads it</h2><p>With a downloaded vision model, the photo is read by your iPhone’s own chip. It isn’t uploaded to an AI service, and there’s no charge per question.</p></div></div>
+<div class="beat"><div class="copy"><h2>You hear the answer</h2><p>The reply is spoken through your glasses. Ask a follow-up and keep walking.</p><p class="note">Illustrated example. Small on-device models can misread text, so check anything important.</p></div></div>
 </div>
+</section>
+
+<section class="band ask"><div class="in split even">
+<div><h2>Point, ask, carry on</h2><p class="soft">A menu abroad, a plant on a hike, a sign that’s hard to read. Open the folder for a few things to try.</p><p><a href="https://github.com/rayl15/OpenVision#demo">Watch the demo on GitHub</a></p></div>
 <div>
 <div class="stage open">
 <div class="folder" aria-hidden="true"><svg class="back" viewBox="0 0 400 300" preserveAspectRatio="none"><path fill="#0f6b4a" d="M0 24Q0 4 20 4h112q14 0 22 13l10 17h216q20 0 20 20v226q0 20-20 20H20q-20 0-20-20z"/><path fill="none" stroke="#7fe8bd" stroke-width="2" d="M2 40V24Q2 6 20 6h112q12 0 20 12l11 18h217q18 0 18 18"/></svg></div>
@@ -35,7 +46,7 @@
 </div></section>
 
 <section class="band deep"><div class="in split">
-<div><h2>Hands-free help, in your own voice</h2><p class="soft">Say “Ok Vision”, then ask. The answer is spoken through your glasses.</p><p><a href="https://github.com/rayl15/OpenVision#demo">Watch the demo on GitHub</a></p></div>
+<div><h2>Hands-free help, in your own voice</h2><p class="soft">Say “Ok Vision”, then ask. The answer is spoken through your glasses.</p></div>
 <ul class="rows">
 <li><h3>Ask about what’s in front of you</h3><p>Take a photo by voice, or start live video and keep asking questions as you look around.</p></li>
 <li><h3>Take meeting notes</h3><p>Speech is transcribed on your phone, then summarised with decisions and action items. It works in English, Hindi, Hinglish and nine more Indian languages.</p></li>
@@ -44,13 +55,21 @@
 </ul>
 </div></section>
 
-<section class="band"><div class="in split">
-<div><h2>You choose which AI sees your photos</h2><p class="soft">Switch at any time in Settings. You bring your own account or key for the online services.</p></div>
-<ul class="rows">
-<li><h3>On your phone</h3><p>Download a vision model such as Qwen 3.5, Bonsai 2 or LFM3-VL to ask about photos without a connection. Apple Intelligence works too, for text questions. Web searches still go online.</p></li>
-<li><h3>In the cloud</h3><p>Use Gemini Live, OpenAI or Grok. Your questions and photos go to the service you pick.</p></li>
-<li><h3>On your own server</h3><p>Connect OpenClaw or Hermes and use the tools you’ve set up there.</p></li>
-</ul>
+<section class="band"><div class="in route">
+<div class="intro"><h2>You decide where your photo goes</h2><p class="soft">Pick an AI in Settings and switch at any time.</p></div>
+<fieldset class="ways"><legend class="soft">Where the AI runs</legend>
+<label><input type="radio" name="way" id="way-phone" checked><span>On your phone</span></label>
+<label><input type="radio" name="way" id="way-cloud"><span>In the cloud</span></label>
+<label><input type="radio" name="way" id="way-server"><span>Your own server</span></label>
+</fieldset>
+<div class="map" aria-hidden="true">
+<div class="node"><svg viewBox="0 0 64 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.500" stroke-linejoin="round"><path d="M5 10q12-4 22 0 3 20-10 20-11 0-12-20zM37 10q10-4 22 0-1 20-12 20-13 0-10-20z"/><path d="M27 13q5-4 10 0"/></g></svg><b>Glasses</b></div><i class="wire"></i>
+<div class="node home"><svg viewBox="0 0 64 40" aria-hidden="true"><rect x="22" y="2" width="20" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="3.500"/><path d="M29 7h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><b>iPhone</b></div><i class="wire out"></i>
+<div class="node away cloud"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M20 32a9 9 0 0 1 0-18 13 13 0 0 1 25-2 10 10 0 0 1 0 20z" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linejoin="round"/></svg><b>AI service</b></div><div class="node away server"><svg viewBox="0 0 64 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.500"><rect x="14" y="4" width="36" height="14" rx="4"/><rect x="14" y="22" width="36" height="14" rx="4"/></g><path d="M21 11h2M21 29h2" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><b>Your server</b></div>
+</div>
+<dl class="panel phone"><div><dt>Your photo</dt><dd>Stays on your iPhone.</dd></div><div><dt>The answer</dt><dd>Written on your iPhone and read aloud by an Apple or Kokoro voice.</dd></div><div><dt>Your spoken question</dt><dd>Turned into text by Apple’s speech recognition, which may use Apple’s servers.</dd></div><div><dt>Which AI</dt><dd>Qwen 3.5, Bonsai 2 or LFM3-VL for photos. Apple Intelligence for text. Web searches still go online.</dd></div></dl>
+<dl class="panel cloud"><div><dt>Your photo</dt><dd>Sent to the service you pick.</dd></div><div><dt>The answer</dt><dd>Written by that service. Live video keeps the conversation going as you look around.</dd></div><div><dt>Your spoken question</dt><dd>Turned into text by Apple’s speech recognition, then sent. Gemini Live and OpenAI’s live mode get your voice directly.</dd></div><div><dt>Which AI</dt><dd>Gemini Live, OpenAI or Grok, with your own key or a supported subscription.</dd></div></dl>
+<dl class="panel server"><div><dt>Your photo</dt><dd>Sent to the server you run.</dd></div><div><dt>The answer</dt><dd>Written by your server, or by whichever AI you’ve connected to it.</dd></div><div><dt>Your spoken question</dt><dd>Turned into text by Apple’s speech recognition, then sent to your server.</dd></div><div><dt>Which AI</dt><dd>OpenClaw or Hermes.</dd></div></dl>
 </div></section>
 
 <section class="band mint"><div class="in">
@@ -66,5 +85,7 @@
 <p>OpenVision is an independent open-source project under the MIT License. It isn’t made or endorsed by Meta, Ray-Ban or Oakley.</p>
 </div></footer>
 <script src="folder.js"></script>
+<script src="assets/three.min.js" defer></script>
+<script src="scene.js" defer></script>
 </body>
 </html>
